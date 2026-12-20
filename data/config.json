@@ -1,0 +1,48 @@
+{
+ "org": "genspark-ai",
+ "repo": "awesome-seedance-2.6-prompts",
+ "model": "Seedance 2.6",
+ "hero": "assets/hero.jpg",
+ "link_base": "https://www.genspark.ai/media-studio",
+ "link_params": {
+  "mode": "video",
+  "model": "fal-ai/bytedance/seedance-2.6"
+ },
+ "about": {
+  "en": [
+   "ByteDance's newest Seedance video model, announced December 2026 together with Seedance 2.6 Flash.",
+   "Versus Seedance 2.5: more natural fast motion (fights, runs, jumps), more polished performance, editing, color and effects, and tighter prompt following.",
+   "Same toolset as 2.5: reference-to-video, video editing, extension and first/last frame, 4-30 seconds at 24 fps, with audio.",
+   "Seedance 2.6 renders at 720p, 1080p or 4K; Seedance 2.6 Flash is the faster, cheaper version at 720p or 1080p.",
+   "Available now in Genspark Media Studio."
+  ],
+  "zh": [
+   "字节跳动最新的 Seedance 视频模型，2026 年 12 月和 Seedance 2.6 Flash 一起发布。",
+   "比 Seedance 2.5：快动作（打斗、奔跑、跳跃）更自然，表演、剪辑、调色和特效更精致，更听提示词。",
+   "能力和 2.5 一样：参考生视频、改视频、延长、首尾帧，4–30 秒，24 帧，带声音。",
+   "Seedance 2.6 支持 720p / 1080p / 4K；Seedance 2.6 Flash 更快更便宜，支持 720p / 1080p。",
+   "现已上线 Genspark Media Studio。"
+  ],
+  "ja": [
+   "ByteDance の最新動画モデル Seedance。2026 年 12 月に Seedance 2.6 Flash と同時発表。",
+   "Seedance 2.5 と比べて、速い動き（アクション、走り、ジャンプ）がより自然に、演技・編集・色・エフェクトがより精緻に、プロンプトへの忠実度も向上。",
+   "機能は 2.5 と同じ：参照動画生成、動画編集、延長、最初と最後のフレーム指定。4〜30 秒、24fps、音声つき。",
+   "Seedance 2.6 は 720p / 1080p / 4K、Seedance 2.6 Flash はより速く安い版で 720p / 1080p。",
+   "Genspark Media Studio で利用できます。"
+  ],
+  "ko": [
+   "ByteDance의 최신 Seedance 영상 모델, 2026년 12월 Seedance 2.6 Flash와 함께 발표.",
+   "Seedance 2.5 대비 빠른 동작(액션, 달리기, 점프)이 더 자연스럽고, 연기·편집·색감·이펙트가 더 정교하며, 프롬프트를 더 잘 따릅니다.",
+   "기능은 2.5와 같습니다: 참조 영상 생성, 영상 편집, 연장, 첫·끝 프레임 지정. 4~30초, 24fps, 오디오 포함.",
+   "Seedance 2.6은 720p / 1080p / 4K, Seedance 2.6 Flash는 더 빠르고 저렴한 버전으로 720p / 1080p.",
+   "지금 Genspark Media Studio에서 사용할 수 있습니다."
+  ]
+ },
+ "notice": {
+  "en": "Every clip marked Made on Genspark was rendered with Seedance 2.6 in Genspark Media Studio from the exact prompt shown.",
+  "zh": "标有 Genspark 实测的片子，都是用页面上这条提示词在 Genspark Media Studio 的 Seedance 2.6 上生成的。",
+  "ja": "Made on Genspark の動画はすべて、掲載のプロンプトそのままで Genspark Media Studio の Seedance 2.6 を使って生成しました。",
+  "ko": "Made on Genspark 표시 영상은 모두 표시된 프롬프트 그대로 Genspark Media Studio의 Seedance 2.6으로 생성했습니다."
+ },
+ "model_id": "fal-ai/bytedance/seedance-2.6"
+}
