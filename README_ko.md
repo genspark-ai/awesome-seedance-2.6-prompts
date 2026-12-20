@@ -1,6 +1,6 @@
 [![English](https://img.shields.io/badge/English-Click%20to%20View-lightgrey)](README.md) [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Click%20to%20View-lightgrey)](README_zh.md) [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-Click%20to%20View-lightgrey)](README_ja.md) [![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-Current-brightgreen)](README_ko.md)
 
-<a href="https://www.genspark.ai/media-studio?mode=video&model=fal-ai%2Fbytedance%2Fseedance-2.6&utm_source=github&utm_medium=awesome&utm_campaign=awesome-seedance-2.6-prompts&utm_content=gallery"><img src="assets/hero.jpg" width="100%"></a>
+<a href="https://www.genspark.ai/media-studio?mode=video&model=fal-ai%2Fbytedance%2Fseedance-2.6&utm_source=github&utm_medium=awesome&utm_campaign=awesome-seedance-2.6-prompts&utm_content=gallery"><img src="assets/hero-launch.jpg" width="100%"></a>
 
 # 🚀 Awesome Seedance 2.6 Prompts
 
@@ -31,7 +31,7 @@
 |---|---|
 | 이 저장소의 프롬프트 수 | **8** |
 | Genspark 생성 | **8** |
-| 마지막 업데이트 | 2026-12-20 01:17 UTC |
+| 마지막 업데이트 | 2026-12-20 01:18 UTC |
 
 ## 🔥 추천
 
