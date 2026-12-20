@@ -16,12 +16,6 @@
 
 **[👉 Genspark에서 Seedance 2.6 사용해 보기 →](https://www.genspark.ai/media-studio?mode=video&model=fal-ai%2Fbytedance%2Fseedance-2.6&utm_source=github&utm_medium=awesome&utm_campaign=awesome-seedance-2.6-prompts&utm_content=gallery)**
 
-| | GitHub README | Genspark |
-|---|---|---|
-| 둘러보기 | 목록 | 필터가 있는 갤러리 |
-| 프롬프트 실행 | 복사해서 붙여넣기 | 클릭 한 번, 자동 입력 |
-| 수정·리믹스 | - | 한 줄만 바꿔 다시 생성 |
-| 전체 프롬프트 | 상위 120개 | 전체 8+개 |
 
 ## Seedance 2.6란?
 
@@ -37,7 +31,7 @@
 |---|---|
 | 이 저장소의 프롬프트 수 | **8** |
 | Genspark 생성 | **8** |
-| 마지막 업데이트 | 2026-12-20 01:16 UTC |
+| 마지막 업데이트 | 2026-12-20 01:17 UTC |
 
 ## 🔥 추천
 

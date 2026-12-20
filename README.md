@@ -16,12 +16,6 @@
 
 **[👉 Try Seedance 2.6 on Genspark →](https://www.genspark.ai/media-studio?mode=video&model=fal-ai%2Fbytedance%2Fseedance-2.6&utm_source=github&utm_medium=awesome&utm_campaign=awesome-seedance-2.6-prompts&utm_content=gallery)**
 
-| | GitHub README | Genspark |
-|---|---|---|
-| Browse | Linear list | Gallery with filters |
-| Run a prompt | Copy and paste | One click, prompt prefilled |
-| Edit / remix | - | Change one line and regenerate |
-| All prompts | Top 120 | All 8+ |
 
 ## What is Seedance 2.6?
 
@@ -37,7 +31,7 @@
 |---|---|
 | Prompts in this repo | **8** |
 | Made on Genspark | **8** |
-| Last updated | 2026-12-20 01:16 UTC |
+| Last updated | 2026-12-20 01:17 UTC |
 
 ## 🔥 Featured
 

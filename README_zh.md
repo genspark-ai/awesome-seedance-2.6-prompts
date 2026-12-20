@@ -16,12 +16,6 @@
 
 **[👉 在 Genspark 试用 Seedance 2.6 →](https://www.genspark.ai/media-studio?mode=video&model=fal-ai%2Fbytedance%2Fseedance-2.6&utm_source=github&utm_medium=awesome&utm_campaign=awesome-seedance-2.6-prompts&utm_content=gallery)**
 
-| | GitHub README | Genspark |
-|---|---|---|
-| 浏览 | 线性列表 | 可筛选的图库 |
-| 运行提示词 | 手动复制粘贴 | 一键打开，提示词已填好 |
-| 修改 / 二创 | - | 改一句话重新生成 |
-| 全部提示词 | 精选 120 条 | 全部 8+ 条 |
 
 ## Seedance 2.6 是什么？
 
@@ -37,7 +31,7 @@
 |---|---|
 | 本仓库提示词数 | **8** |
 | Genspark 实测 | **8** |
-| 最近更新 | 2026-12-20 01:16 UTC |
+| 最近更新 | 2026-12-20 01:17 UTC |
 
 ## 🔥 精选
 

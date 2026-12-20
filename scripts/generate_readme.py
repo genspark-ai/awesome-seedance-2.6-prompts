@@ -232,9 +232,6 @@ def render(cfg: dict, items: list, lang: str) -> str:
     if cfg.get("notice", {}).get(lang):
         lines += [f"> 📌 {cfg['notice'][lang]}", ""]
     lines += [f"## 🌐 {t['gallery']}", "", f"**[👉 {t['gallery']} →]({gallery_link(cfg, lang)})**", ""]
-    lines += [f"| | GitHub README | Genspark |", "|---|---|---|"]
-    for a, b, c in t["cmp"]:
-        lines.append(f"| {a} | {b.format(n=MAX_ITEMS)} | {c.format(total=total)} |")
     lines += ["", f"## {t['what'].format(model=model)}", ""]
     lines += [f"- {b}" for b in cfg["about"][lang]]
     lines += ["", f"## 📊 {t['stats']}", "", "| | |", "|---|---|", f"| {t['total']} | **{total}** |", f"| {t['made']} | **{made}** |", f"| {t['updated']} | {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')} |", ""]

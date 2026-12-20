@@ -16,12 +16,6 @@
 
 **[👉 Genspark で Seedance 2.6 を試す →](https://www.genspark.ai/media-studio?mode=video&model=fal-ai%2Fbytedance%2Fseedance-2.6&utm_source=github&utm_medium=awesome&utm_campaign=awesome-seedance-2.6-prompts&utm_content=gallery)**
 
-| | GitHub README | Genspark |
-|---|---|---|
-| 閲覧 | リスト | 絞り込みできるギャラリー |
-| プロンプトを実行 | コピー＆ペースト | ワンクリック、入力済み |
-| 編集・アレンジ | - | 一行変えて再生成 |
-| プロンプト数 | 上位 120 件 | 全 8+ 件 |
 
 ## Seedance 2.6 とは？
 
@@ -37,7 +31,7 @@
 |---|---|
 | このリポジトリのプロンプト数 | **8** |
 | Genspark で生成 | **8** |
-| 最終更新 | 2026-12-20 01:16 UTC |
+| 最終更新 | 2026-12-20 01:17 UTC |
 
 ## 🔥 注目
 
