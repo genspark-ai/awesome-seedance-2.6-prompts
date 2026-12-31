@@ -204,8 +204,10 @@ def render_item(cfg: dict, item: dict, no: int, lang: str) -> str:
         out += [f"**{t['why']}:** {item['why']}", ""]
     meta = []
     if item.get("author"):
-        handle = item["author"].lstrip("@")
-        meta.append(f"**{t['author']}:** [@{handle}](https://x.com/{handle})" if "/" not in handle else f"**{t['author']}:** {item['author']}")
+        author = item["author"]
+        if author.startswith("@"):
+            author = f"[{author}](https://x.com/{author[1:]})"
+        meta.append(f"**{t['author']}:** {author}")
     meta.append(f"**{t['source']}:** [{t['source']}]({item['source_url']})")
     out += [" | ".join(meta), ""]
     out += [f"**[👉 {t['try']} →]({deep_link(cfg, item, lang)})**", "", "---", ""]
