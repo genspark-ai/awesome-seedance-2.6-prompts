@@ -182,7 +182,8 @@ def render_item(cfg: dict, item: dict, no: int, lang: str) -> str:
     target = item.get("video_url") or item.get("demo_url") or item["source_url"]
     out.append(f"#### {t['result']}")
     if media:
-        out.append(f'<a href="{target}"><img src="{media}" width="{item.get('poster_width', 640)}"></a>')
+        width = item.get("poster_width", 640)
+        out.append(f'<a href="{target}"><img src="{media}" width="{width}"></a>')
         out.append("")
     links = []
     if item.get("video_url"):
