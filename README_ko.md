@@ -4,7 +4,7 @@
 
 # 🚀 Awesome Seedance 2.6 Prompts
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Prompts](https://img.shields.io/badge/prompts-8-orange) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-green)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Prompts](https://img.shields.io/badge/prompts-10-orange) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-green)
 
 > 바로 복사해 쓸 수 있는 Seedance 2.6 프롬프트를 결과물과 함께 모았습니다. 모든 프롬프트는 클릭 한 번으로 Genspark에서 열립니다.
 
@@ -29,9 +29,9 @@
 
 | | |
 |---|---|
-| 이 저장소의 프롬프트 수 | **8** |
+| 이 저장소의 프롬프트 수 | **10** |
 | Genspark 생성 | **8** |
-| 마지막 업데이트 | 2026-12-31 08:02 UTC |
+| 마지막 업데이트 | 2026-12-31 08:57 UTC |
 
 ## 🔥 추천
 
@@ -237,6 +237,117 @@ Single unbroken steadicam take, no cuts. Start on a quiet cobblestone street at 
 **작성자:** [Genspark Media Studio](https://www.genspark.ai/media-studio) | **원본 게시물:** [원본 게시물](https://github.com/genspark-ai/awesome-seedance-2.6-prompts/releases/download/videos/flower-shop-one-take.mp4)
 
 **[👉 Genspark에서 이 프롬프트 사용하기 →](https://www.genspark.ai/media-studio?mode=video&model=fal-ai%2Fbytedance%2Fseedance-2.6&prompt=Single+unbroken+steadicam+take%2C+no+cuts.+Start+on+a+quiet+cobblestone+street+at+morning+outside+a+small+family+flower+shop+with+a+hand-painted+blank+wooden+door%2C+push+through+the+open+door%2C+glide+past+an+elderly+florist+trimming+the+stems+of+sunflowers+on+a+wooden+workbench+%28hands+and+scissors+accurate%29%2C+weave+between+buckets+of+tulips+and+hanging+dried+lavender%2C+continue+to+the+back+greenhouse+where+a+young+woman+in+a+denim+apron+waters+ferns%2C+then+rise+and+tilt+up+to+the+glass+roof+as+sunlight+flares+through+the+leaves.+People+keep+consistent+faces+and+clothes+the+whole+time%3B+everything+is+unbranded%2C+no+logos%2C+no+readable+signs.+Sound%3A+street+birds%2C+door+bell+chime%2C+scissors+snipping%2C+water+sprinkling%2C+soft+acoustic+guitar.&utm_source=github&utm_medium=awesome&utm_campaign=awesome-seedance-2.6-prompts&utm_content=gs-flower-shop-one-take)**
+
+---
+
+### No. 9: Ink-painted transformation, one brushstroke per drumbeat
+
+![transformation](https://img.shields.io/badge/-transformation-blue)
+
+#### 결과
+<a href="https://github.com/genspark-ai/awesome-seedance-2.6-prompts/releases/download/videos/sd-001.mp4"><img src="assets/posters/sd-001.jpg" width="640"></a>
+
+[영상 보기](https://github.com/genspark-ai/awesome-seedance-2.6-prompts/releases/download/videos/sd-001.mp4)
+
+#### 프롬프트
+<details><summary>[Global Setting] 30-second epic fantasy transformation sequence, 16:9, photorealistic live-action, cinematic stock-footage grandeur: ultra-detailed, soft high contrast, royal violet ink and molten gold light, volumetric haze. Played completely sincere, no irony, no humor. One con ...</summary>
+
+```text
+[Global Setting] 30-second epic fantasy transformation sequence, 16:9, photorealistic live-action, cinematic stock-footage grandeur: ultra-detailed, soft high contrast, royal violet ink and molten gold light, volumetric haze. Played completely sincere, no irony, no humor. One continuous transformation with a few hard cuts on the beats. No dialogue. No readable text anywhere.
+
+[Character] SELENE, THE CELESTIAL WITCH: a woman in her late twenties, elegant face, high cheekbones, calm dark eyes, long straight hair falling to her waist, starting a natural soft brown. She starts in a simple pale cream linen dress, barefoot. Serene, solemn, powerful.
+
+[Setting] A floating void of faded lavender parchment: an infinite soft paper-textured space, pale lavender and cream, with faint aged stains, delicate fibers and drifting dust in the light. No ground, no horizon.
+
+[Spatial layout, fixed] Selene always at the center of the frame, floating upright. The ink always spreads and swirls around her. The sigil always burns directly beneath her feet. The camera always pushes in toward her, never pulling away until the final shot.
+
+[0–4s] Silence. Selene floats motionless in the lavender parchment void, eyes closed, arms relaxed, hair drifting slowly. A single deep drumbeat. A first drop of royal violet ink blooms in the air beside her, spreading like twilight smoke dissolving in water.
+
+[4–9s] More ink blooms all around her, curling in slow luminous clouds. Then the first calligraphy strokes lash through the air around her body, sharp and fast like brushstrokes of violet light, each one landing on a drumbeat with a burst of ink droplets.
+
+[9–14s] The strokes wrap around her hair, and the ink stains it from root to tip: her hair turns deep dark purple, the tips glowing molten gold, floating and spreading out around her like ink in water.
+
+[14–20s] The transformation: brushstrokes sketch her robes onto her body in luminous violet lines, then the lines fill with deep color: flowing midnight-violet robes covered in tiny golden star patterns, wide sleeves, a high collar. She opens her eyes: delicate glowing gold markings appear beneath them like thin brushed lines. Each stroke lands on a drumbeat.
+
+[20–25s] A circular sigil burns open beneath her feet: rings of abstract ancient brush glyphs in the style of seal carvings, purely decorative, no readable characters, glowing violet, with splashes of molten gold light bursting from its edges. A long staff topped with a crescent moon is drawn in the air in one sweeping violet brushstroke, then becomes solid in her right hand.
+
+[25–30s] The climax: the drums peak. Selene thrusts the crescent staff forward toward the camera in a powerful signature pose, robes and purple-gold hair flaring outward. A huge burst of violet and gold calligraphy strokes explodes around her in a perfect circle, framing her. She holds the pose, perfectly still, locked inside the burst. Hold.
+
+[Camera] A slow, steady push-in toward Selene through drifting veils of violet ink, the veils parting like pages turning in a storm, the camera accelerating slightly with the drums, with hard cuts on the strongest beats: a close-up on her hair being stained purple, a close-up on her eyes opening with the gold markings, a low angle on the burning sigil, and a final frontal wide shot on the staff-forward pose, the camera stopping dead for the hold.
+
+[Audio] A rising tribal-orchestral drumbeat building over 30 seconds, each brush impact synced to a drum hit, a soft ethereal choir, the whisper of ink spreading through water, sharp swishes of brushstrokes, paper pages fluttering, a deep warm hum from the sigil, molten gold crackling, and a final huge drum hit on the calligraphy burst.
+
+[Consistency] Same woman, same face in every shot. The ink is always royal violet, the light always molten gold. Final hair always dark purple with golden tips. The ink spreads like smoke in water, never like liquid splashing onto the floor. No readable text, letters or characters anywhere. No slow motion except the final hold.
+```
+
+</details>
+
+**좋은 점:** Second-by-second beats, a fixed spatial layout and one rule for how the ink moves keep a 30-second transformation readable from plain linen dress to final pose.
+
+**작성자:** [@LudovicCreator](https://x.com/LudovicCreator) | **원본 게시물:** [원본 게시물](https://x.com/LudovicCreator/status/2138349584598405395)
+
+**[👉 Genspark에서 이 프롬프트 사용하기 →](https://www.genspark.ai/media-studio?mode=video&model=fal-ai%2Fbytedance%2Fseedance-2.6&prompt=%5BGlobal+Setting%5D+30-second+epic+fantasy+transformation+sequence%2C+16%3A9%2C+photorealistic+live-action%2C+cinematic+stock-footage+grandeur%3A+ultra-detailed%2C+soft+high+contrast%2C+royal+violet+ink+and+molten+gold+light%2C+volumetric+haze.+Played+completely+sincere%2C+no+irony%2C+no+humor.+One+continuous+transformation+with+a+few+hard+cuts+on+the+beats.+No+dialogue.+No+readable+text+anywhere.%0A%0A%5BCharacter%5D+SELENE%2C+THE+CELESTIAL+WITCH%3A+a+woman+in+her+late+twenties%2C+elegant+face%2C+high+cheekbones%2C+calm+dark+eyes%2C+long+straight+hair+falling+to+her+waist%2C+starting+a+natural+soft+brown.+She+starts+in+a+simple+pale+cream+linen+dress%2C+barefoot.+Serene%2C+solemn%2C+powerful.%0A%0A%5BSetting%5D+A+floating+void+of+faded+lavender+parchment%3A+an+infinite+soft+paper-textured+space%2C+pale+lavender+and+cream%2C+with+faint+aged+stains%2C+delicate+fibers+and+drifting+dust+in+the+light.+No+ground%2C+no+horizon.%0A%0A%5BSpatial+layout%2C+fixed%5D+Selene+always+at+the+center+of+the+frame%2C+floating+upright.+The+ink+always+spreads+and+swirls+around+her.+The+sigil+always+burns+directly+beneath+her+feet.+The+camera+always+pushes+in+toward+her%2C+never+pulling+away+until+the+final+shot.%0A%0A%5B0%E2%80%934s%5D+Silence.+Selene+floats+motionless+in+the+lavender+parchment+void%2C+eyes+closed%2C+arms+relaxed%2C+hair+drifting+slowly.+A+single+deep+drumbeat.+A+first+drop+of+royal+violet+ink+blooms+in+the+air+beside+her%2C+spreading+like+twilight+smoke+dissolving+in+water.%0A%0A%5B4%E2%80%939s%5D+More+ink+blooms+all+around+her%2C+curling+in+slow+luminous+clouds.+Then+the+first+calligraphy+strokes+lash+through+the+air+around+her+body%2C+sharp+and+fast+like+brushstrokes+of+violet+light%2C+each+one+landing+on+a+drumbeat+with+a+burst+of+ink+droplets.%0A%0A%5B9%E2%80%9314s%5D+The+strokes+wrap+around+her+hair%2C+and+the+ink+stains+it+from+root+to+tip%3A+her+hair+turns+deep+dark+purple%2C+the+tips+glowing+molten+gold%2C+floating+and+spreading+out+around+her+like+ink+in+water.%0A%0A%5B14%E2%80%9320s%5D+The+transformation%3A+brushstrokes+sketch+her+robes+onto+her+body+in+luminous+violet+lines%2C+then+the+lines+fill+with+deep+color%3A+flowing+midnight-violet+robes+covered+in+tiny+golden+star+patterns%2C+wide+sleeves%2C+a+high+collar.+She+opens+her+eyes%3A+delicate+glowing+gold+markings+appear+beneath+them+like+thin+brushed+lines.+Each+stroke+lands+on+a+drumbeat.%0A%0A%5B20%E2%80%9325s%5D+A+circular+sigil+burns+open+beneath+her+feet%3A+rings+of+abstract+ancient+brush+glyphs+in+the+style+of+seal+carvings%2C+purely+decorative%2C+no+readable+characters%2C+glowing+violet%2C+with+splashes+of+molten+gold+light+bursting+from+its+edges.+A+long+staff+topped+with+a+crescent+moon+is+drawn+in+the+air+in+one+sweeping+violet+brushstroke%2C+then+becomes+solid+in+her+right+hand.%0A%0A%5B25%E2%80%9330s%5D+The+climax%3A+the+drums+peak.+Selene+thrusts+the+crescent+staff+forward+toward+the+camera+in+a+powerful+signature+pose%2C+robes+and+purple-gold+hair+flaring+outward.+A+huge+burst+of+violet+and+gold+calligraphy+strokes+explodes+around+her+in+a+perfect+circle%2C+framing+her.+She+holds+the+pose%2C+perfectly+still%2C+locked+inside+the+burst.+Hold.%0A%0A%5BCamera%5D+A+slow%2C+steady+push-in+toward+Selene+through+drifting+veils+of+violet+ink%2C+the+veils+parting+like+pages+turning+in+a+storm%2C+the+camera+accelerating+slightly+with+the+drums%2C+with+hard+cuts+on+the+strongest+beats%3A+a+close-up+on+her+hair+being+stained+purple%2C+a+close-up+on+her+eyes+opening+with+the+gold+markings%2C+a+low+angle+on+the+burning+sigil%2C+and+a+final+frontal+wide+shot+on+the+staff-forward+pose%2C+the+camera+stopping+dead+for+the+hold.%0A%0A%5BAudio%5D+A+rising+tribal-orchestral+drumbeat+building+over+30+seconds%2C+each+brush+impact+synced+to+a+drum+hit%2C+a+soft+ethereal+choir%2C+the+whisper+of+ink+spreading+through+water%2C+sharp+swishes+of+brushstrokes%2C+paper+pages+fluttering%2C+a+deep+warm+hum+from+the+sigil%2C+molten+gold+crackling%2C+and+a+final+huge+drum+hit+on+the+calligraphy+burst.%0A%0A%5BConsistency%5D+Same+woman%2C+same+face+in+every+shot.+The+ink+is+always+royal+violet%2C+the+light+always+molten+gold.+Final+hair+always+dark+purple+with+golden+tips.+The+ink+spreads+like+smoke+in+water%2C+never+like+liquid+splashing+onto+the+floor.+No+readable+text%2C+letters+or+characters+anywhere.+No+slow+motion+except+the+final+hold.&utm_source=github&utm_medium=awesome&utm_campaign=awesome-seedance-2.6-prompts&utm_content=sd-001)**
+
+---
+
+### No. 10: A kiss for every sit-up: a three-shot romantic comedy
+
+![performance](https://img.shields.io/badge/-performance-blue)
+
+#### 결과
+<a href="https://github.com/genspark-ai/awesome-seedance-2.6-prompts/releases/download/videos/sd-002.mp4"><img src="assets/posters/sd-002.jpg" width="640"></a>
+
+[영상 보기](https://github.com/genspark-ai/awesome-seedance-2.6-prompts/releases/download/videos/sd-002.mp4)
+
+#### 프롬프트
+<details><summary>FORMAT
+16-second VERTICAL 9:16 live-action romantic comedy, 3 shots. Real human actors filmed with a real camera. NOT animation, NOT 3D, NOT a cartoon.
+
+REALISM
+Real skin pores, light sweat, individual curls, fabric stretch, natural motion blur. Real body weight and physics in ev ...</summary>
+
+```text
+FORMAT
+16-second VERTICAL 9:16 live-action romantic comedy, 3 shots. Real human actors filmed with a real camera. NOT animation, NOT 3D, NOT a cartoon.
+
+REALISM
+Real skin pores, light sweat, individual curls, fabric stretch, natural motion blur. Real body weight and physics in every sit-up.
+
+CHARACTERS
+THE WOMAN: about 27, very beautiful, tanned skin, long dark curly hair, curvy fit figure with a full bust, tiny waist and round hips, dusty pink sports bra and matching skin-tight high-waisted leggings, barefoot.
+THE MAN: about 32, short dark curly hair, short beard, navy button-up shirt with rolled sleeves, beige trousers.
+
+ENVIRONMENT
+Living room at golden hour. Tall windows with sheer curtains glowing orange, beige tufted sofa with rust-red cushions, wooden floor, dark exercise mat.
+
+TIMELINE
+0.0-2.7 Wide side view at floor level. She lies on the mat with her knees bent and hands behind her head. He kneels at her feet and holds her knees. She does full sit-ups, and each time she comes up he leans in and gives her a quick kiss on the lips, then she goes back down.
+2.7-9.2 Medium side view. Another kiss at the top. She stays up for a moment, they look at each other and laugh, one more kiss, then she drops down and keeps going. Every full sit-up ends with a quick kiss. He smiles wider each time.
+9.2-16.0 Close-up side view of both faces. She comes up with her eyes closed and lips puckered. He stops a few centimetres away and does not kiss her. She holds the pose and waits. He raises his eyebrows and grins. At 12.0 she opens her eyes and stares at him, lips still puckered. He laughs, takes her face in both hands and finally kisses her at 13.7. They end nose to nose, laughing.
+
+CAMERA
+Side profile in all shots, static with a very slow push-in, shallow depth of field, warm backlight.
+
+AUDIO
+Quiet room tone, soft breathing, mat rustle, quick kiss sounds, their laughter. No music.
+
+CONTINUITY
+She is always on the left, he is always on the right. Hands behind her head during every sit-up. Same outfits, hair and light in all shots.
+
+HARD MOMENTS
+Every sit-up MUST be complete: back down to the mat, then all the way up to his face. In the last shot he MUST stop before her lips and MUST NOT kiss her until he holds her face.
+
+NEGATIVE CONSTRAINTS
+No cartoon look, no plastic skin, no extra people, no extra fingers, no merging faces, no logos, no captions, no watermarks.
+```
+
+</details>
+
+**좋은 점:** The joke rests on timing, and the prompt pins it down: which second he stops, which second she opens her eyes, and a rule that he must not kiss her before that.
+
+**작성자:** [@Primee32](https://x.com/Primee32) | **원본 게시물:** [원본 게시물](https://x.com/Primee32/status/2136905888996700331)
+
+**[👉 Genspark에서 이 프롬프트 사용하기 →](https://www.genspark.ai/media-studio?mode=video&model=fal-ai%2Fbytedance%2Fseedance-2.6&prompt=FORMAT%0A16-second+VERTICAL+9%3A16+live-action+romantic+comedy%2C+3+shots.+Real+human+actors+filmed+with+a+real+camera.+NOT+animation%2C+NOT+3D%2C+NOT+a+cartoon.%0A%0AREALISM%0AReal+skin+pores%2C+light+sweat%2C+individual+curls%2C+fabric+stretch%2C+natural+motion+blur.+Real+body+weight+and+physics+in+every+sit-up.%0A%0ACHARACTERS%0ATHE+WOMAN%3A+about+27%2C+very+beautiful%2C+tanned+skin%2C+long+dark+curly+hair%2C+curvy+fit+figure+with+a+full+bust%2C+tiny+waist+and+round+hips%2C+dusty+pink+sports+bra+and+matching+skin-tight+high-waisted+leggings%2C+barefoot.%0ATHE+MAN%3A+about+32%2C+short+dark+curly+hair%2C+short+beard%2C+navy+button-up+shirt+with+rolled+sleeves%2C+beige+trousers.%0A%0AENVIRONMENT%0ALiving+room+at+golden+hour.+Tall+windows+with+sheer+curtains+glowing+orange%2C+beige+tufted+sofa+with+rust-red+cushions%2C+wooden+floor%2C+dark+exercise+mat.%0A%0ATIMELINE%0A0.0-2.7+Wide+side+view+at+floor+level.+She+lies+on+the+mat+with+her+knees+bent+and+hands+behind+her+head.+He+kneels+at+her+feet+and+holds+her+knees.+She+does+full+sit-ups%2C+and+each+time+she+comes+up+he+leans+in+and+gives+her+a+quick+kiss+on+the+lips%2C+then+she+goes+back+down.%0A2.7-9.2+Medium+side+view.+Another+kiss+at+the+top.+She+stays+up+for+a+moment%2C+they+look+at+each+other+and+laugh%2C+one+more+kiss%2C+then+she+drops+down+and+keeps+going.+Every+full+sit-up+ends+with+a+quick+kiss.+He+smiles+wider+each+time.%0A9.2-16.0+Close-up+side+view+of+both+faces.+She+comes+up+with+her+eyes+closed+and+lips+puckered.+He+stops+a+few+centimetres+away+and+does+not+kiss+her.+She+holds+the+pose+and+waits.+He+raises+his+eyebrows+and+grins.+At+12.0+she+opens+her+eyes+and+stares+at+him%2C+lips+still+puckered.+He+laughs%2C+takes+her+face+in+both+hands+and+finally+kisses+her+at+13.7.+They+end+nose+to+nose%2C+laughing.%0A%0ACAMERA%0ASide+profile+in+all+shots%2C+static+with+a+very+slow+push-in%2C+shallow+depth+of+field%2C+warm+backlight.%0A%0AAUDIO%0AQuiet+room+tone%2C+soft+breathing%2C+mat+rustle%2C+quick+kiss+sounds%2C+their+laughter.+No+music.%0A%0ACONTINUITY%0AShe+is+always+on+the+left%2C+he+is+always+on+the+right.+Hands+behind+her+head+during+every+sit-up.+Same+outfits%2C+hair+and+light+in+all+shots.%0A%0AHARD+MOMENTS%0AEvery+sit-up+MUST+be+complete%3A+back+down+to+the+mat%2C+then+all+the+way+up+to+his+face.+In+the+last+shot+he+MUST+stop+before+her+lips+and+MUST+NOT+kiss+her+until+he+holds+her+face.%0A%0ANEGATIVE+CONSTRAINTS%0ANo+cartoon+look%2C+no+plastic+skin%2C+no+extra+people%2C+no+extra+fingers%2C+no+merging+faces%2C+no+logos%2C+no+captions%2C+no+watermarks.&utm_source=github&utm_medium=awesome&utm_campaign=awesome-seedance-2.6-prompts&utm_content=sd-002)**
 
 ---
 
