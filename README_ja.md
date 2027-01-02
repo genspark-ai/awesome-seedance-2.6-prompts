@@ -4,7 +4,7 @@
 
 # 🚀 Awesome Seedance 2.6 Prompts
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Prompts](https://img.shields.io/badge/prompts-34-orange) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-green)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![Prompts](https://img.shields.io/badge/prompts-35-orange) ![License](https://img.shields.io/badge/license-CC%20BY%204.0-green)
 
 > そのまま使える Seedance 2.6 プロンプトを、生成結果つきで紹介します。どのプロンプトもワンクリックで Genspark で開けます。
 
@@ -29,9 +29,9 @@
 
 | | |
 |---|---|
-| このリポジトリのプロンプト数 | **34** |
+| このリポジトリのプロンプト数 | **35** |
 | Genspark で生成 | **8** |
-| 最終更新 | 2027-01-02 02:12 UTC |
+| 最終更新 | 2027-01-02 02:15 UTC |
 
 ## 🔥 注目
 
@@ -1944,6 +1944,56 @@ Environment: A futuristic metropolitan highway at midnight, surrounded by toweri
 **作者:** [@azed_ai](https://x.com/azed_ai) | **元投稿:** [元投稿](https://x.com/azed_ai/status/2137954769197207699)
 
 **[👉 Genspark でこのプロンプトを試す →](https://www.genspark.ai/tools/seedance-2-6-prompts?id=sd-026&utm_source=github&utm_medium=awesome&utm_campaign=awesome-seedance-2.6-prompts&utm_content=sd-026)**
+
+---
+
+### No. 35: The Storm Mage: a lightning transformation played dead serious
+
+![transformation](https://img.shields.io/badge/-transformation-blue)
+
+#### 結果
+<a href="https://github.com/genspark-ai/awesome-seedance-2.6-prompts/releases/download/videos/sd-027.mp4"><img src="assets/posters/sd-027.jpg" width="640"></a>
+
+[動画を見る](https://github.com/genspark-ai/awesome-seedance-2.6-prompts/releases/download/videos/sd-027.mp4)
+
+#### プロンプト
+<details><summary>[Global Setting] 30-second epic fantasy transformation sequence, 16:9, photorealistic live-action, cinematic stock-footage grandeur: ultra-detailed, high contrast, deep blacks, electric blue and white light, volumetric haze. Played completely sincere, no irony, no humor. One cont ...</summary>
+
+```text
+[Global Setting] 30-second epic fantasy transformation sequence, 16:9, photorealistic live-action, cinematic stock-footage grandeur: ultra-detailed, high contrast, deep blacks, electric blue and white light, volumetric haze. Played completely sincere, no irony, no humor. One continuous transformation with a few hard cuts on the beats. No dialogue. No text anywhere.
+
+[Character] KAEL, THE STORM MAGE: a man in his thirties, sharp face, intense grey eyes, a short dark beard, long dark hair to his shoulders. He starts in a simple dark grey tunic and ends in full storm robes. Calm, solemn, powerful.
+
+[Setting] An abstract sky temple floating in a void: no ground, only fragments of pale stone columns and broken arches drifting slowly in a deep blue-black sky, thick storm clouds far below, faint lightning flickering inside them.
+
+[Spatial layout, fixed] Kael always at the center of the frame, suspended in the air. The lightning ribbons always orbit him clockwise. The camera always orbits counterclockwise, opposite to the ribbons. The sigil always forms directly beneath his feet.
+
+[0–4s] Darkness. A single flash of lightning reveals Kael floating motionless in the void, eyes closed, arms relaxed at his sides, the stone fragments drifting around him. A low sustained chord begins.
+
+[4–9s] Kael opens his eyes, which glow faintly blue. Three thin ribbons of electric blue lightning appear and begin orbiting him clockwise, faster and faster, crackling. The camera starts orbiting slowly the other way.
+
+[9–14s] The ribbons wrap around his arms and chest. His hair lifts violently upward as if pulled by a storm, the tips flashing bright white with each pulse of lightning. Sparks crawl across his skin and clothes. The chord rises.
+
+[14–20s] The transformation: his plain tunic breaks apart into light, and layered storm robes assemble piece by piece in sharp glowing panels, each panel snapping into place with a flash: a long deep navy outer robe, a silver-trimmed collar, armored shoulder plates edged with blue light, a wide sash. Each panel lands on a beat of the music.
+
+[20–25s] A huge circular thunder sigil blooms beneath his feet: concentric rings of abstract geometric glowing lines, no letters, no symbols that read as text. Branching sparks shoot outward from its edges like lightning across the void. A tall staff of dark metal and crystal materializes in his right hand, lightning running along it.
+
+[25–30s] The climax: the chord peaks. Kael raises the staff high above his head in a powerful signature pose, robes and hair whipping outward. A massive white-blue lightning starburst explodes behind him, filling the background with radiating light. He holds the pose, perfectly still, framed against the burst. Hold.
+
+[Camera] A smooth continuous counterclockwise orbit around Kael, opposite the ribbons' spin, slowly accelerating with the music, with hard cuts on the strongest beats: a close-up on his opening eyes, a close-up on his hair flashing white, a low angle on the sigil blooming, and a final low-angle wide shot on the signature pose, the camera stopping dead for the hold.
+
+[Audio] A rising dramatic orchestral chord building over 30 seconds, with deep drums and a choir. Crackling electricity, sharp thunder hits synced to each robe panel, wind rushing, sparks sizzling, a deep resonant hum from the sigil, and a final colossal thunderclap on the starburst.
+
+[Consistency] Same man, same face, same beard in every shot. The lightning is always electric blue and white. The ribbons always spin clockwise, the camera always counterclockwise. No text, no letters, no readable symbols. No slow motion except the final hold.
+```
+
+</details>
+
+**ここがいい:** Fixed rules for who orbits which way, plus beats locked to the music, keep a 30-second transformation readable from first spark to final pose.
+
+**作者:** [@LudovicCreator](https://x.com/LudovicCreator) | **元投稿:** [元投稿](https://x.com/LudovicCreator/status/2137624742668509235)
+
+**[👉 Genspark でこのプロンプトを試す →](https://www.genspark.ai/tools/seedance-2-6-prompts?id=sd-027&utm_source=github&utm_medium=awesome&utm_campaign=awesome-seedance-2.6-prompts&utm_content=sd-027)**
 
 ---
 
