@@ -3,11 +3,7 @@
  "repo": "awesome-seedance-2.6-prompts",
  "model": "Seedance 2.6",
  "hero": "assets/hero-launch.jpg",
- "link_base": "https://www.genspark.ai/media-studio",
- "link_params": {
-  "mode": "video",
-  "model": "fal-ai/bytedance/seedance-2.6"
- },
+ "link_base": "https://www.genspark.ai/tools/seedance-2-6-prompts",
  "about": {
   "en": [
    "ByteDance's newest Seedance video model, announced December 2026 together with Seedance 2.6 Flash.",
@@ -43,6 +39,5 @@
   "zh": "标有 Genspark 实测的片子，都是用页面上这条提示词在 Genspark Media Studio 的 Seedance 2.6 上生成的。",
   "ja": "Made on Genspark の動画はすべて、掲載のプロンプトそのままで Genspark Media Studio の Seedance 2.6 を使って生成しました。",
   "ko": "Made on Genspark 표시 영상은 모두 표시된 프롬프트 그대로 Genspark Media Studio의 Seedance 2.6으로 생성했습니다."
- },
- "model_id": "fal-ai/bytedance/seedance-2.6"
+ }
 }
